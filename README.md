@@ -93,3 +93,7 @@ To format the code using Prettier, run:
 ```
 npm run format
 ```
+
+## License
+
+[MITNC-1.0](LICENSE)

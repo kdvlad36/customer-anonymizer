@@ -2,6 +2,7 @@
     "name": "customer-anonymizer",
     "version": "1.0.0",
     "description": "Customer data anonymization service",
+    "license": "SEE LICENSE IN LICENSE",
     "main": "dist/app.js",
     "scripts": {
         "build": "tsc",
